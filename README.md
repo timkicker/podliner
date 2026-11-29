@@ -284,7 +284,12 @@ dotnet run --project Podliner.App
 **PR flow:**
 - Fork → branch → PR to `main`
 
-If podliner is useful to you, you can [buy me a coffee](https://buymeacoffee.com/timkicker).
+<a href="https://buymeacoffee.com/timkicker">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pachadotdev/buymeacoffee-badges/main/bmc-black.svg">
+    <img alt="Buy me a coffee" src="https://raw.githubusercontent.com/pachadotdev/buymeacoffee-badges/main/bmc-white.svg" height="20">
+  </picture>
+</a>
 
 ## Bug reports, logs & roadmap
 When filing an issue, please include:
