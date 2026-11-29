@@ -284,6 +284,8 @@ dotnet run --project Podliner.App
 **PR flow:**
 - Fork → branch → PR to `main`
 
+If podliner is useful to you, you can [buy me a coffee](https://buymeacoffee.com/timkicker).
+
 ## Bug reports, logs & roadmap
 When filing an issue, please include:
 - `podliner --version` output (shows exact version + RID)
