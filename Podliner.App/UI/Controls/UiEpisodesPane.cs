@@ -90,7 +90,7 @@ internal sealed class UiEpisodesPane
         _host.Add(EmptyHint);
 
         _detailsFrame = new FrameView("Shownotes") { X = 0, Y = 0, Width = Dim.Fill(), Height = Dim.Fill() };
-        Details = new TextView { X = 0, Y = 0, Width = Dim.Fill(), Height = Dim.Fill(), ReadOnly = true, WordWrap = true };
+        Details = new WheelTextView { X = 0, Y = 0, Width = Dim.Fill(), Height = Dim.Fill(), ReadOnly = true, WordWrap = true };
         _detailsFrame.Add(Details);
 
         ChaptersList = new UiChaptersList();

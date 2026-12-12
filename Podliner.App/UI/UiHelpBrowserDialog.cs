@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Linq;
 using System.Collections.Generic;
+using Podliner.App.UI.Controls;
 using Terminal.Gui;
 using Podliner.Core;
 
@@ -31,7 +32,7 @@ namespace Podliner.App.UI
                 Width  = Dim.Percent(35),
                 Height = Dim.Fill(1)
             };
-            var keyDetails = new TextView {
+            var keyDetails = new WheelTextView {
                 X = Pos.Right(keyList) + 2, Y = 2,
                 Width = Dim.Fill(1), Height = Dim.Fill(1),
                 ReadOnly = true, WordWrap = true
@@ -61,7 +62,7 @@ namespace Podliner.App.UI
                 Height = Dim.Fill(1)
             };
 
-            var cmdDetails = new TextView {
+            var cmdDetails = new WheelTextView {
                 X = Pos.Right(cmdList) + 2, Y = 2,
                 Width = Dim.Fill(1), Height = Dim.Fill(1),
                 ReadOnly = true, WordWrap = true

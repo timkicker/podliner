@@ -127,7 +127,7 @@ internal sealed class SyncUseCase
                 try
                 {
                     var dlg = new Dialog("Sync Help", 80, 28);
-                    var tv = new TextView { ReadOnly = true, WordWrap = true, X = 0, Y = 0, Width = Dim.Fill(), Height = Dim.Fill() };
+                    var tv = new Podliner.App.UI.Controls.WheelTextView { ReadOnly = true, WordWrap = true, X = 0, Y = 0, Width = Dim.Fill(), Height = Dim.Fill() };
                     tv.Text = Podliner.App.HelpCatalog.SyncDoc;
                     dlg.Add(tv);
                     var ok = new Button("OK", is_default: true);
